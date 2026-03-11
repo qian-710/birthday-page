@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>生日快乐！</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .birthday-card {
+      background: white;
+      border-radius: 20px;
+      padding: 40px;
+      max-width: 500px;
+      width: 100%;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    h1 {
+      color: #e74c3c;
+      margin-bottom: 20px;
+      font-size: 2.5em;
+    }
+
+    .birthday-message {
+      font-size: 1.2em;
+      line-height: 1.6;
+      color: #333;
+      margin-bottom: 30px;
+    }
+
+    .friend-name {
+      color: #e74c3c;
+      font-weight: bold;
+    }
+
+    .from {
+      font-style: italic;
+      color: #666;
+      margin-top: 20px;
+    }
+
+    .balloon {
+      width: 60px;
+      height: 80px;
+      background: #e74c3c;
+      border-radius: 50%;
+      position: relative;
+      margin: 20px auto;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .balloon:before {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 2px;
+      height: 30px;
+      background: #95a5a6;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+  </style>
+</head>
+<body>
+<div class="birthday-card">
+  <div class="balloon"></div>
+
+  <h1>🎂 生日快乐！</h1>
+
+  <div class="birthday-message">
+    亲爱的 <span class="friend-name">[朋友的名字]</span>，<br><br>
+    在这个特别的日子里，祝你：<br>
+    心想事成，万事如意！<br>
+    愿你的每一天都充满阳光和欢笑！<br><br>
+    新的一岁，新的精彩！
+  </div>
+
+  <p class="from">—— 来自关心你的朋友</p>
+</div>
+</body>
+</html>
